@@ -2,6 +2,7 @@ import 'package:uuid/uuid.dart';
 
 import '../grid/grid_template.dart';
 import '../list/list_template.dart';
+import '../pane/pane_template.dart';
 import '../template.dart';
 
 /// A container template that displays multiple child templates as tabs on
@@ -54,6 +55,7 @@ class AATabBarTemplate implements AATemplate {
   static String _runtimeTypeOf(AATemplate t) {
     if (t is AAListTemplate) return 'FAAListTemplate';
     if (t is AAGridTemplate) return 'FAAGridTemplate';
+    if (t is AAPaneTemplate) return 'FAAPaneTemplate';
     return 'FAAUnknown';
   }
 }
